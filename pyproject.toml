@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mergecase"
+version = "0.1.0"
+description = "Spot file and folder names that can collide when you merge two Git branches"
+requires-python = ">=3.10"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+keywords = ["git", "merge", "windows", "macos", "portability"]
+
+[project.scripts]
+mergecase = "mergecase.__main__:main"
+
+[tool.setuptools]
+packages = ["mergecase"]
